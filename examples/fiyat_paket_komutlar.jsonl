@@ -1,0 +1,14 @@
+{"komut": "fiyat", "kullanici": "u1", "kaynak": "ODA-1", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}
+{"komut": "rezervasyon", "kullanici": "u1", "kaynak": "ODA-1", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T12:00"}
+{"komut": "fiyat", "kullanici": "u2", "kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}
+{"komut": "kaynak_ekle", "id": "ODA-3", "ad": "Yeni Oda", "tur": "ODA", "izinli_roller": ["OGRENCI"]}
+{"komut": "fiyat", "kullanici": "u2", "kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}
+{"komut": "fiyat", "kullanici": "u1", "kaynak": "YAZ-2", "baslangic": "2027-03-08T15:30", "bitis": "2027-03-08T16:30"}
+{"komut": "paket", "kullanici": "u1", "kalemler": [{"kaynak": "ODA-1", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}]}
+{"komut": "paket", "kullanici": "u5", "kalemler": [{"kaynak": "ODA-1", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}, {"kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}]}
+{"komut": "paket", "kullanici": "u1", "kalemler": [{"kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}, {"kaynak": "CIH-1", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}]}
+{"komut": "paket", "kullanici": "u2", "kalemler": [{"kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}, {"kaynak": "ODA-2", "baslangic": "2027-03-08T10:30", "bitis": "2027-03-08T11:30"}]}
+{"komut": "paket", "kullanici": "u4", "kalemler": [{"kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}, {"kaynak": "ODA-3", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}]}
+{"komut": "paket", "kullanici": "u2", "kalemler": [{"kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}, {"kaynak": "ODA-3", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}]}
+{"komut": "iptal", "rezervasyon": "r2"}
+{"komut": "fiyat", "kullanici": "u3", "kaynak": "ODA-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T11:00"}

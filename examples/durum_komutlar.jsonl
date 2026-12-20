@@ -1,0 +1,19 @@
+{"komut": "rezervasyon", "kullanici": "u1", "kaynak": "YAZ-2", "baslangic": "2027-03-08T10:00", "bitis": "2027-03-08T12:00"}
+{"komut": "giris", "rezervasyon": "r1"}
+{"komut": "saat", "zaman": "2027-03-08T09:50"}
+{"komut": "giris", "rezervasyon": "r1"}
+{"komut": "giris", "rezervasyon": "r1"}
+{"komut": "iptal", "rezervasyon": "r1"}
+{"komut": "saat", "zaman": "2027-03-08T10:11"}
+{"komut": "cikis", "rezervasyon": "r1"}
+{"komut": "fiyat", "kullanici": "u2", "kaynak": "YAZ-2", "baslangic": "2027-03-08T10:30", "bitis": "2027-03-08T11:00"}
+{"komut": "fiyat", "kullanici": "u2", "kaynak": "YAZ-2", "baslangic": "2027-03-08T10:45", "bitis": "2027-03-08T11:15"}
+{"komut": "fiyat", "kullanici": "u1", "kaynak": "YAZ-2", "baslangic": "2027-03-08T10:45", "bitis": "2027-03-08T11:15"}
+{"komut": "rezervasyon", "kullanici": "u1", "kaynak": "YAZ-2", "baslangic": "2027-03-08T11:15", "bitis": "2027-03-08T12:00"}
+{"komut": "saat", "zaman": "2027-03-08T11:14"}
+{"komut": "giris", "rezervasyon": "r2"}
+{"komut": "saat", "zaman": "2027-03-08T12:00"}
+{"komut": "rezervasyon", "kullanici": "u2", "kaynak": "ODA-1", "baslangic": "2027-03-08T12:00", "bitis": "2027-03-08T13:00"}
+{"komut": "saat", "zaman": "2027-03-08T12:15"}
+{"komut": "giris", "rezervasyon": "r3"}
+{"komut": "saat", "zaman": "2027-03-08T12:14"}

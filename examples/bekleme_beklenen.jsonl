@@ -1,0 +1,14 @@
+{"no": 1, "komut": "rezervasyon", "durum": "TAMAM", "rezervasyon_id": "r1", "ucret": 8, "bakiye": 112}
+{"no": 2, "komut": "bekleme", "durum": "TAMAM", "bekleme_id": "b1", "sira": 1}
+{"no": 3, "komut": "bekleme", "durum": "TAMAM", "bekleme_id": "b2", "sira": 2}
+{"no": 4, "komut": "bekleme", "durum": "TAMAM", "bekleme_id": "b3", "sira": 2}
+{"no": 5, "komut": "bekleme", "durum": "TAMAM", "bekleme_id": "b4", "sira": 4}
+{"no": 6, "komut": "iptal", "durum": "TAMAM", "iade": 4, "bakiye": 116, "guvenilirlik": 80, "olaylar": [{"zaman": "2027-03-08T08:00", "tur": "OTOMATIK_ATAMA", "bekleme": "b3", "rezervasyon": "r2", "kullanici": "u2", "ucret": 4, "bakiye": 116}, {"zaman": "2027-03-08T08:00", "tur": "OTOMATIK_ATAMA", "bekleme": "b4", "rezervasyon": "r3", "kullanici": "u3", "ucret": 5, "bakiye": 295}]}
+{"no": 7, "komut": "iptal", "durum": "TAMAM", "iade": 2, "bakiye": 118, "guvenilirlik": 90, "olaylar": []}
+{"no": 8, "komut": "fiyat", "durum": "TAMAM", "ucret": 5}
+{"no": 9, "komut": "bekleme", "durum": "RED", "kod": "BEKLEME_GEREKSIZ"}
+{"no": 10, "komut": "bekleme", "durum": "RED", "kod": "ARDISIK_KULLANIM"}
+{"no": 11, "komut": "iptal", "durum": "TAMAM", "iade": 2, "bakiye": 293, "guvenilirlik": 80, "olaylar": [{"zaman": "2027-03-08T08:00", "tur": "OTOMATIK_ATAMA", "bekleme": "b2", "rezervasyon": "r4", "kullanici": "u3", "ucret": 4, "bakiye": 293}]}
+{"no": 12, "komut": "saat", "durum": "TAMAM", "olaylar": []}
+{"no": 13, "komut": "bekleme", "durum": "RED", "kod": "GECMIS_ZAMAN"}
+{"no": 14, "komut": "saat", "durum": "TAMAM", "olaylar": [{"zaman": "2027-03-08T14:15", "tur": "GELMEDI", "rezervasyon": "r4", "kullanici": "u3", "guvenilirlik": 65}]}

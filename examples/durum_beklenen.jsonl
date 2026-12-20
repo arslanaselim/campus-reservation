@@ -1,0 +1,19 @@
+{"no": 1, "komut": "rezervasyon", "durum": "TAMAM", "rezervasyon_id": "r1", "ucret": 36, "bakiye": 84}
+{"no": 2, "komut": "giris", "durum": "RED", "kod": "GIRIS_PENCERESI_DISI"}
+{"no": 3, "komut": "saat", "durum": "TAMAM", "olaylar": []}
+{"no": 4, "komut": "giris", "durum": "TAMAM", "yeni_durum": "KULLANIMDA"}
+{"no": 5, "komut": "giris", "durum": "RED", "kod": "DURUM_HATASI"}
+{"no": 6, "komut": "iptal", "durum": "RED", "kod": "DURUM_HATASI"}
+{"no": 7, "komut": "saat", "durum": "TAMAM", "olaylar": []}
+{"no": 8, "komut": "cikis", "durum": "TAMAM", "yeni_durum": "TAMAMLANDI", "guvenilirlik": 80, "olaylar": []}
+{"no": 9, "komut": "fiyat", "durum": "RED", "kod": "HAZIRLIK_IHLALI"}
+{"no": 10, "komut": "fiyat", "durum": "TAMAM", "ucret": 9}
+{"no": 11, "komut": "fiyat", "durum": "RED", "kod": "ARDISIK_KULLANIM"}
+{"no": 12, "komut": "rezervasyon", "durum": "TAMAM", "rezervasyon_id": "r2", "ucret": 14, "bakiye": 70}
+{"no": 13, "komut": "saat", "durum": "TAMAM", "olaylar": []}
+{"no": 14, "komut": "giris", "durum": "TAMAM", "yeni_durum": "KULLANIMDA"}
+{"no": 15, "komut": "saat", "durum": "TAMAM", "olaylar": [{"zaman": "2027-03-08T12:00", "tur": "TAMAMLANDI", "rezervasyon": "r2", "kullanici": "u1", "guvenilirlik": 82}]}
+{"no": 16, "komut": "rezervasyon", "durum": "TAMAM", "rezervasyon_id": "r3", "ucret": 4, "bakiye": 116}
+{"no": 17, "komut": "saat", "durum": "TAMAM", "olaylar": [{"zaman": "2027-03-08T12:15", "tur": "GELMEDI", "rezervasyon": "r3", "kullanici": "u2", "guvenilirlik": 75}]}
+{"no": 18, "komut": "giris", "durum": "RED", "kod": "DURUM_HATASI"}
+{"no": 19, "komut": "saat", "durum": "RED", "kod": "SAAT_GERI"}
